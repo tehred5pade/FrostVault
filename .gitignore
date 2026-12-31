@@ -1,0 +1,6 @@
+release.jks
+*.jks
+out/
+*.apk
+*.csv
+*.fvault
